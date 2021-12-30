@@ -3,8 +3,10 @@
 # Starting the Application
 
 # MDPerTool Main Window
-* Quick Mode
-* Advanced Mode
+
+**Quick Mode**
+
+**Advanced Mode**
 
 # MDPerTool New Calculation
 ## Input files, output folder and General parameters

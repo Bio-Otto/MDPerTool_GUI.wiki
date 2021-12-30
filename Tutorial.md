@@ -9,9 +9,12 @@
 **Advanced Mode**
 
 # MDPerTool New Calculation
-## Input files, output folder and General parameters
-## Calculation Settings
-## Starting and Monitoring
+
+**Input files, output folder and General parameters**
+
+**Calculation Settings**
+
+**Starting and Monitoring**
 
 # MDPerTool Analysis using output files
 

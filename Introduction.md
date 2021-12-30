@@ -8,7 +8,6 @@ The main functionality of the software includes:
 * Each Residue Energy Calculation from Trajectory (*.xtc or *.dcd)
 * Real-time monitoring of the running simulation
 * A visualization interface for:
-
 > 3D Directed Shortest path representation on protein
 > Source-Target based pair network construction
 

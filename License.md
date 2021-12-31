@@ -80,5 +80,5 @@ The Company may, in its sole discretion, at any time and for any or no reason, s
 <h1>Contact Us</h1>
 <p>If you have any questions about this Agreement, You can contact Us:</p>
 <ul>
-<li>By email: halil.ibrahim.oozdemir@gmail.com</li>
+<li>By email: halil DOT Ibrahim DOT oozdemir AT gmail DOTcom</li>
 </ul>
